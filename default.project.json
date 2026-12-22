@@ -4,36 +4,239 @@
   "tree": {
     "$className": "DataModel",
     "ReplicatedStorage": {
-      "Shared": { "$path": "src/shared" }
+      "Shared": {
+        "$path": "src/shared"
+      }
     },
     "ServerScriptService": {
-      "Server": { "$path": "src/server" }
+      "Server": {
+        "$path": "src/server"
+      }
     },
     "StarterPlayer": {
       "StarterPlayerScripts": {
-        "Client": { "$path": "src/client" }
+        "Client": {
+          "$path": "src/client"
+        }
       }
     },
     "Workspace": {
-      "$ignoreUnknownInstances": true,
-      "Platform": {
-        "$className": "Part",
-        "$properties": {
-          "Anchored": true,
-          "CFrame": [0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-          "Size": [256, 2, 256],
-          "Color": [0.12, 0.43, 0.56]
-        }
-      },
-      "Spawn": {
+      "SpawnLocation": {
+        "Decal": {
+          "$properties": {
+            "Face": "Top",
+            "Transparency": 0,
+            "Color3": [
+              1,
+              1,
+              1
+            ],
+            "Texture": "rbxasset://textures/SpawnLocation.png"
+          },
+          "$className": "Decal"
+        },
         "$className": "SpawnLocation",
         "$properties": {
+          "Enabled": true,
+          "BottomSurface": "Smooth",
+          "Color": [
+            0.6392157077789307,
+            0.6352941393852234,
+            0.6470588445663452
+          ],
           "Anchored": true,
-          "CFrame": [0, 0.5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
-          "Size": [12, 1, 12],
-          "Duration": 0
+          "AllowTeamChangeOnTouch": false,
+          "Neutral": true,
+          "Duration": 0,
+          "Transparency": 0,
+          "CFrame": [
+            0,
+            0.5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "TopSurface": "Smooth",
+          "Locked": false,
+          "Material": "Plastic",
+          "CastShadow": true,
+          "Size": [
+            12,
+            1,
+            12
+          ]
         }
-      }
+      },
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "BottomSurface": "Smooth",
+          "Color": [
+            0.35686275362968445,
+            0.35686275362968445,
+            0.35686275362968445
+          ],
+          "Anchored": true,
+          "Transparency": 0,
+          "CFrame": [
+            0,
+            -8,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "TopSurface": "Smooth",
+          "Locked": true,
+          "Material": "Plastic",
+          "CastShadow": true,
+          "Size": [
+            2048,
+            16,
+            2048
+          ]
+        },
+        "Texture": {
+          "$properties": {
+            "OffsetStudsU": 0,
+            "Transparency": 0.800000011920929,
+            "Color3": [
+              0,
+              0,
+              0
+            ],
+            "OffsetStudsV": 0,
+            "StudsPerTileV": 8,
+            "Face": "Top",
+            "StudsPerTileU": 8,
+            "Texture": "rbxassetid://6372755229"
+          },
+          "$className": "Texture"
+        }
+      },
+      "$properties": {
+        "Gravity": 196.1999969482422
+      },
+      "$ignoreUnknownInstances": true
+    },
+    "Lighting": {
+      "SunRays": {
+        "$properties": {
+          "Enabled": true,
+          "Intensity": 0.009999999776482582,
+          "Spread": 0.10000000149011612
+        },
+        "$className": "SunRaysEffect"
+      },
+      "DepthOfField": {
+        "$properties": {
+          "Enabled": false,
+          "FarIntensity": 0.10000000149011612,
+          "FocusDistance": 0.05000000074505806,
+          "InFocusRadius": 30,
+          "NearIntensity": 0.75
+        },
+        "$className": "DepthOfFieldEffect"
+      },
+      "Sky": {
+        "$properties": {
+          "StarCount": 3000,
+          "SkyboxUp": "rbxassetid://6412503613",
+          "MoonTextureId": "rbxassetid://6444320592",
+          "SkyboxBk": "rbxassetid://6444884337",
+          "SkyboxOrientation": [
+            0,
+            0,
+            0
+          ],
+          "CelestialBodiesShown": true,
+          "SkyboxLf": "rbxassetid://6444884337",
+          "SkyboxDn": "rbxassetid://6444884785",
+          "SunTextureId": "rbxassetid://6196665106",
+          "SunAngularSize": 11,
+          "SkyboxFt": "rbxassetid://6444884337",
+          "SkyboxRt": "rbxassetid://6444884337",
+          "MoonAngularSize": 11
+        },
+        "$className": "Sky"
+      },
+      "Atmosphere": {
+        "$properties": {
+          "Density": 0.30000001192092896,
+          "Haze": 0,
+          "Color": [
+            0.7803921699523926,
+            0.7803921699523926,
+            0.7803921699523926
+          ],
+          "Decay": [
+            0.4156862795352936,
+            0.43921568989753723,
+            0.4901960790157318
+          ],
+          "Glare": 0,
+          "Offset": 0.25
+        },
+        "$className": "Atmosphere"
+      },
+      "$properties": {
+        "ExposureCompensation": 0,
+        "ColorShift_Bottom": [
+          0,
+          0,
+          0
+        ],
+        "FogColor": [
+          0.7529412508010864,
+          0.7529412508010864,
+          0.7529412508010864
+        ],
+        "FogEnd": 100000,
+        "LightingStyle": "Soft",
+        "ClockTime": 14.5,
+        "EnvironmentDiffuseScale": 1,
+        "EnvironmentSpecularScale": 1,
+        "ShadowSoftness": 0.20000000298023224,
+        "FogStart": 0,
+        "Ambient": [
+          0.27450981736183167,
+          0.27450981736183167,
+          0.27450981736183167
+        ],
+        "GlobalShadows": true,
+        "GeographicLatitude": 0,
+        "Brightness": 3,
+        "ColorShift_Top": [
+          0,
+          0,
+          0
+        ],
+        "PrioritizeLightingQuality": true
+      },
+      "Bloom": {
+        "$properties": {
+          "Enabled": true,
+          "Threshold": 2,
+          "Intensity": 1,
+          "Size": 24
+        },
+        "$className": "BloomEffect"
+      },
+      "$className": "Lighting"
     }
   }
 }
