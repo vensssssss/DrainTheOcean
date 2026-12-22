@@ -1,0 +1,39 @@
+{
+  "name": "Drain The Ocean",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "Server": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": { "$path": "src/client" }
+      }
+    },
+    "Workspace": {
+      "$ignoreUnknownInstances": true,
+      "Platform": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "CFrame": [0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+          "Size": [256, 2, 256],
+          "Color": [0.12, 0.43, 0.56]
+        }
+      },
+      "Spawn": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "CFrame": [0, 0.5, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+          "Size": [12, 1, 12],
+          "Duration": 0
+        }
+      }
+    }
+  }
+}
